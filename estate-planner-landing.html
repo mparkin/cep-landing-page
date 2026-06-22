@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michael S. Parkin, CEP® • Accredited Investment Fiduciary®</title>
+    <!-- 
+      CUSTOMIZATION NOTES:
+      - Replace (408) 555-0123 with your actual phone number (multiple places)
+      - Replace michael@secureinvestmentmanagement.com if needed
+      - Logo and headshot use relative files: cep-logo.jpg + MPHeadshot.jpg
+      - File should live next to those images in Downloads for images to load
+    -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Inter:wght@300;400;500;600&amp;display=swap');
+        
+        :root {
+            --navy: #0F2942;
+            --gold: #C5A46E;
+        }
+        
+        .heading-serif {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        .section-header {
+            font-family: 'Playfair Display', Georgia, serif;
+            letter-spacing: -0.025em;
+        }
+
+        .nav-link {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .nav-link:hover {
+            color: #C5A46E;
+        }
+
+        .service-card {
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), 
+                        box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .trust-badge {
+            background: linear-gradient(135deg, #0F2942 0%, #1a3c5a 100%);
+        }
+
+        .questionnaire-container {
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        }
+
+        .form-checkbox {
+            accent-color: #C5A46E;
+        }
+
+        .hero-bg {
+            background: linear-gradient(135deg, #0F2942 0%, #162d48 100%);
+        }
+
+        .gold-accent {
+            color: #C5A46E;
+        }
+
+        .stat-number {
+            font-variant-numeric: tabular-nums;
+        }
+
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+
+        .success-modal {
+            animation: fadeInScale 0.2s ease-out forwards;
+        }
+
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .professional-shadow {
+            box-shadow: 0 10px 15px -3px rgb(15 41 66 / 0.1), 
+                        0 4px 6px -4px rgb(15 41 66 / 0.1);
+        }
+    </style>
+</head>
+<body class="smooth-scroll bg-slate-50 text-slate-800 font-sans">
+    <!-- NAVBAR -->
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-x-3">
+                    <img src="cep-logo.jpg" alt="CEP® Logo" class="h-11 w-auto" onerror="this.style.display='none'">
+                    <div>
+                        <div class="font-semibold text-2xl tracking-tighter text-[#0F2942]">Michael S. Parkin</div>
+                        <div class="text-[10px] text-slate-500 -mt-1 tracking-[1.5px] font-medium">CEP® • AIF®</div>
+                    </div>
+                </div>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center gap-x-9 text-sm font-medium">
+                    <a href="#services" class="nav-link text-slate-600 hover:text-slate-900">Services</a>
+                    <a href="#about" class="nav-link text-slate-600 hover:text-slate-900">About</a>
+                    <a href="#questionnaire" class="nav-link text-slate-600 hover:text-slate-900">Get Started</a>
+                </div>
+
+                <div class="hidden md:flex items-center gap-x-4">
+                    <a href="tel:4085550123" 
+                       class="flex items-center gap-x-2 px-5 py-2.5 text-sm font-semibold text-[#0F2942] hover:bg-slate-100 rounded-full border border-slate-200 transition-colors">
+                        <i class="fa-solid fa-phone mr-1.5"></i>
+                        <span>(408) 555-0123</span>
+                    </a>
+                    <a href="#questionnaire" 
+                       class="px-6 py-2.5 rounded-full bg-[#0F2942] hover:bg-[#162d48] text-white text-sm font-semibold transition-all active:scale-[0.985]">
+                        Start Questionnaire
+                    </a>
+                </div>
+
+                <!-- Mobile -->
+                <div class="md:hidden">
+                    <a href="#questionnaire" 
+                       class="px-5 py-2 bg-[#0F2942] text-white text-sm font-semibold rounded-full">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-bg text-white">
+        <div class="max-w-6xl mx-auto px-6 pt-16 pb-20 md:pt-20 md:pb-24">
+            <div class="grid md:grid-cols-12 gap-y-12 items-center">
+                <div class="md:col-span-7">
+                    <div class="inline-flex items-center gap-x-2 px-4 py-1 rounded-full bg-white/10 text-white/90 text-xs font-medium tracking-widest mb-6">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>CALIFORNIA • SINCE 2012</span>
+                    </div>
+                    
+                    <h1 class="heading-serif text-5xl md:text-6xl leading-[1.05] tracking-tighter font-bold mb-6">
+                        Secure your legacy.<br>
+                        Protect your family.
+                    </h1>
+                    
+                    <p class="max-w-lg text-xl text-white/80 mb-9">
+                        Personalized estate planning from a Certified Estate Planner® and Accredited Investment Fiduciary®. 
+                        Clear guidance. Thoughtful strategies. Peace of mind.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#questionnaire" 
+                           class="inline-flex items-center justify-center gap-x-3 px-9 h-14 bg-[#C5A46E] hover:bg-[#b38d51] text-[#0F2942] font-semibold rounded-2xl text-base transition-all active:scale-[0.985]">
+                            <span>Tell us what you need (1 min)</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="tel:4085550123" 
+                           class="inline-flex items-center justify-center gap-x-2.5 px-8 h-14 border border-white/30 hover:bg-white/10 rounded-2xl text-base font-medium transition-colors">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>Call (408) 555-0123</span>
+                        </a>
+                    </div>
+
+                    <div class="flex items-center gap-x-8 mt-9 text-sm">
+                        <div class="flex items-center -space-x-2">
+                            <div class="w-7 h-7 rounded-full bg-white/20 ring-2 ring-[#0F2942]"></div>
+                            <div class="w-7 h-7 rounded-full bg-white/30 ring-2 ring-[#0F2942]"></div>
+                            <div class="w-7 h-7 rounded-full bg-white/40 ring-2 ring-[#0F2942]"></div>
+                        </div>
+                        <div class="text-white/70">Trusted by 400+ California families</div>
+                    </div>
+                </div>
+
+                <!-- Hero image / trust visual -->
+                <div class="md:col-span-5">
+                    <div class="relative mx-auto max-w-[238px] md:max-w-none">
+                        <div class="bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-2 shadow-2xl">
+                            <img src="MPHeadshot.jpg" alt="Michael S. Parkin, CEP®, AIF®" 
+                                 class="rounded-2xl w-full object-cover shadow-inner" 
+                                 style="aspect-ratio: 4 / 3.6; max-height: 294px;"
+                                 onerror="this.src='https://picsum.photos/id/1011/620/520'">
+                        </div>
+                        <div class="absolute -bottom-3 -right-3 bg-white rounded-2xl px-5 py-3 shadow-xl flex items-center gap-x-3">
+                            <div>
+                                <div class="text-emerald-600 text-xs font-semibold tracking-wider">CREDENTIALED</div>
+                                <div class="text-[#0F2942] font-semibold text-lg leading-none">CEP® • AIF®</div>
+                            </div>
+                            <div class="h-9 w-px bg-slate-200"></div>
+                            <div class="text-xs">
+                                <div class="font-medium text-slate-700">Estate Planning</div>
+                                <div class="text-emerald-600 text-xs">Professional</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- TRUST BAR -->
+    <div class="border-b bg-white py-5">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-wrap items-center justify-center gap-x-10 gap-y-3 text-sm text-slate-500 font-medium">
+                <div class="flex items-center gap-x-2"><i class="fa-solid fa-check text-emerald-500"></i> <span>California Licensed</span></div>
+                <div class="flex items-center gap-x-2"><i class="fa-solid fa-check text-emerald-500"></i> <span>CEP® &amp; AIF® Certified</span></div>
+                <div class="flex items-center gap-x-2"><i class="fa-solid fa-check text-emerald-500"></i> <span>400+ Families Served</span></div>
+                <div class="flex items-center gap-x-2"><i class="fa-solid fa-check text-emerald-500"></i> <span>Free Initial Consultations</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services" class="max-w-7xl mx-auto px-6 pt-16 pb-12">
+        <div class="text-center mb-10">
+            <div class="uppercase text-xs tracking-[3px] text-[#C5A46E] font-semibold mb-2">WHAT I OFFER</div>
+            <h2 class="section-header text-4xl tracking-tighter font-bold text-[#0F2942]">Comprehensive Estate Planning Services</h2>
+            <p class="mt-3 max-w-md mx-auto text-slate-600">Every plan is custom-built for your family, your assets, and your goals.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Service cards -->
+            <div class="service-card bg-white border border-slate-200 rounded-3xl p-7 professional-shadow">
+                <div class="w-11 h-11 flex items-center justify-center rounded-2xl bg-[#0F2942] text-white mb-6">
+                    <i class="fa-solid fa-file-signature text-xl"></i>
+                </div>
+                <h3 class="font-semibold text-xl mb-2">Wills &amp; Living Trusts</h3>
+                <p class="text-slate-600 text-[15px]">Custom wills and revocable living trusts designed to avoid probate and control how your assets are distributed.</p>
+            </div>
+            
+            <div class="service-card bg-white border border-slate-200 rounded-3xl p-7 professional-shadow">
+                <div class="w-11 h-11 flex items-center justify-center rounded-2xl bg-[#0F2942] text-white mb-6">
+                    <i class="fa-solid fa-user-shield text-xl"></i>
+                </div>
+                <h3 class="font-semibold text-xl mb-2">Powers of Attorney</h3>
+                <p class="text-slate-600 text-[15px]">Durable financial and healthcare powers of attorney so trusted loved ones can act on your behalf when you can't.</p>
+            </div>
+            
+            <div class="service-card bg-white border border-slate-200 rounded-3xl p-7 professional-shadow">
+                <div class="w-11 h-11 flex items-center justify-center rounded-2xl bg-[#0F2942] text-white mb-6">
+                    <i class="fa-solid fa-hand-holding-heart text-xl"></i>
+                </div>
+                <h3 class="font-semibold text-xl mb-2">Probate Avoidance</h3>
+                <p class="text-slate-600 text-[15px]">Strategic trust funding and beneficiary planning to minimize or eliminate the cost and delay of probate.</p>
+            </div>
+            
+            <div class="service-card bg-white border border-slate-200 rounded-3xl p-7 professional-shadow">
+                <div class="w-11 h-11 flex items-center justify-center rounded-2xl bg-[#0F2942] text-white mb-6">
+                    <i class="fa-solid fa-piggy-bank text-xl"></i>
+                </div>
+                <h3 class="font-semibold text-xl mb-2">Retirement Account Planning</h3>
+                <p class="text-slate-600 text-[15px]">Proper beneficiary designations for IRAs, 401(k)s and other retirement accounts to protect heirs and reduce taxes.</p>
+            </div>
+            
+            <div class="service-card bg-white border border-slate-200 rounded-3xl p-7 professional-shadow">
+                <div class="w-11 h-11 flex items-center justify-center rounded-2xl bg-[#0F2942] text-white mb-6">
+                    <i class="fa-solid fa-chart-line text-xl"></i>
+                </div>
+                <h3 class="font-semibold text-xl mb-2">Estate Tax Strategies</h3>
+                <p class="text-slate-600 text-[15px]">Advanced planning techniques to minimize estate and gift taxes and maximize what your family keeps.</p>
+            </div>
+            
+            <div class="service-card bg-white border border-slate-200 rounded-3xl p-7 professional-shadow">
+                <div class="w-11 h-11 flex items-center justify-center rounded-2xl bg-[#0F2942] text-white mb-6">
+                    <i class="fa-solid fa-hands-helping text-xl"></i>
+                </div>
+                <h3 class="font-semibold text-xl mb-2">Special Needs &amp; Legacy Planning</h3>
+                <p class="text-slate-600 text-[15px]">Special needs trusts, charitable planning, and legacy documents that reflect your values and protect vulnerable loved ones.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="bg-white border-y">
+        <div class="max-w-6xl mx-auto px-6 py-16">
+            <div class="grid md:grid-cols-12 gap-x-12 items-center">
+                <div class="md:col-span-5 mb-10 md:mb-0">
+                    <div class="relative">
+                        <img src="MPHeadshot.jpg" alt="Michael Parkin portrait, CEP®, AIF®" 
+                             class="rounded-3xl w-full max-w-[315px] mx-auto shadow-xl object-cover"
+                             style="aspect-ratio: 5 / 4.6"
+                             onerror="this.src='https://picsum.photos/id/1005/540/480'">
+                        
+                        <div class="absolute -bottom-4 -left-4 bg-[#0F2942] rounded-2xl px-6 py-4 text-white shadow-lg">
+                            <div class="flex items-center gap-x-4">
+                                <div>
+                                    <div class="text-3xl font-semibold tracking-tighter">12+</div>
+                                    <div class="text-xs uppercase tracking-widest text-white/70">Years of Experience</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:col-span-7">
+                    <div class="uppercase text-[#C5A46E] text-xs font-semibold tracking-[3px] mb-2">MEET YOUR PLANNER</div>
+                    <h2 class="section-header text-[#0F2942] text-4xl tracking-tighter font-bold mb-5">Michael S. Parkin, CEP®, AIF®</h2>
+                    
+                    <div class="prose prose-slate max-w-none text-[15.2px] leading-relaxed">
+                        <p class="mb-4">As a Certified Estate Planner® and Accredited Investment Fiduciary®, I help individuals and families across California create clear, effective estate plans that protect their assets and provide peace of mind for their loved ones.</p>
+                        
+                        <p class="mb-4">With more than a decade of focused experience, I specialize in revocable living trusts, powers of attorney, beneficiary optimization, and advanced planning strategies designed to reduce probate costs and protect family wealth.</p>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-x-8 gap-y-4 mt-7 text-sm">
+                        <div>
+                            <div class="font-semibold text-[#0F2942]">Education &amp; Credentials</div>
+                            <ul class="text-slate-600 mt-1 space-y-0.5">
+                                <li>• Certified Estate Planner® (CEP®)</li>
+                                <li>• Accredited Investment Fiduciary® (AIF®)</li>
+                                <li>• Investment Advisor Representative (IAR)</li>
+                                <li>• Notary Public</li>
+                                <li>• California Licensed Professional</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-[#0F2942]">Areas of Focus</div>
+                            <ul class="text-slate-600 mt-1 space-y-0.5">
+                                <li>• Trust-Based Estate Plans</li>
+                                <li>• Retirement &amp; Beneficiary Planning</li>
+                                <li>• Health Care &amp; Medicare Planning</li>
+                                <li>• Multi-Generational Wealth</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUESTIONNAIRE -->
+    <section id="questionnaire" class="max-w-5xl mx-auto px-6 pt-14 pb-20">
+        <div class="text-center mb-9">
+            <div class="inline-block px-4 py-1 rounded-full text-xs tracking-widest bg-[#0F2942] text-[#C5A46E] font-medium mb-3">1-MINUTE FORM</div>
+            <h2 class="section-header text-4xl tracking-tighter text-[#0F2942] font-bold">What services are you interested in?</h2>
+            <p class="text-slate-600 mt-3 max-w-sm mx-auto">Select all that apply. This helps me prepare a focused conversation for you.</p>
+        </div>
+
+        <div class="questionnaire-container bg-white border border-slate-200 rounded-3xl p-8 md:p-10 shadow-xl max-w-3xl mx-auto">
+            <form id="interest-form" onsubmit="handleFormSubmit(event)">
+                <!-- Contact Info -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+                    <div class="md:col-span-1">
+                        <label class="block text-xs uppercase tracking-wider font-semibold mb-1.5 text-slate-600">Full Name</label>
+                        <input type="text" id="fullName" required 
+                               class="w-full border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-[#C5A46E] placeholder:text-slate-400 text-sm"
+                               placeholder="Jane Smith">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold mb-1.5 text-slate-600">Email Address</label>
+                        <input type="email" id="email" required 
+                               class="w-full border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-[#C5A46E] placeholder:text-slate-400 text-sm"
+                               placeholder="you@email.com">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider font-semibold mb-1.5 text-slate-600">Phone Number</label>
+                        <input type="tel" id="phone" required 
+                               class="w-full border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-[#C5A46E] placeholder:text-slate-400 text-sm"
+                               placeholder="(408) 555-1234">
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div class="mb-2">
+                    <label class="block text-xs uppercase tracking-wider font-semibold mb-3 text-slate-600">Services I'm Interested In</label>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-2 gap-y-1 mb-8">
+                    <div class="flex items-start gap-3 py-1.5">
+                        <input type="checkbox" id="svc-will" value="Creating or updating a Will" class="form-checkbox mt-1.5 w-4 h-4 accent-[#C5A46E]">
+                        <label for="svc-will" class="text-sm cursor-pointer">Creating or updating a Will</label>
+                    </div>
+                    <div class="flex items-start gap-3 py-1.5">
+                        <input type="checkbox" id="svc-trust" value="Establishing a Living / Revocable Trust" class="form-checkbox mt-1.5 w-4 h-4 accent-[#C5A46E]">
+                        <label for="svc-trust" class="text-sm cursor-pointer">Establishing a Living / Revocable Trust</label>
+                    </div>
+                    <div class="flex items-start gap-3 py-1.5">
+                        <input type="checkbox" id="svc-poa" value="Financial or Healthcare Power of Attorney" class="form-checkbox mt-1.5 w-4 h-4 accent-[#C5A46E]">
+                        <label for="svc-poa" class="text-sm cursor-pointer">Financial or Healthcare Power of Attorney</label>
+                    </div>
+                    <div class="flex items-start gap-3 py-1.5">
+                        <input type="checkbox" id="svc-beneficiary" value="Beneficiary reviews (IRA, 401k, insurance)" class="form-checkbox mt-1.5 w-4 h-4 accent-[#C5A46E]">
+                        <label for="svc-beneficiary" class="text-sm cursor-pointer">Beneficiary reviews (IRA, 401k, insurance)</label>
+                    </div>
+                    <div class="flex items-start gap-3 py-1.5">
+                        <input type="checkbox" id="svc-probate" value="Avoiding probate / Trust funding" class="form-checkbox mt-1.5 w-4 h-4 accent-[#C5A46E]">
+                        <label for="svc-probate" class="text-sm cursor-pointer">Avoiding probate / Trust funding</label>
+                    </div>
+                    <div class="flex items-start gap-3 py-1.5">
+                        <input type="checkbox" id="svc-tax" value="Estate tax planning strategies" class="form-checkbox mt-1.5 w-4 h-4 accent-[#C5A46E]">
+                        <label for="svc-tax" class="text-sm cursor-pointer">Estate tax planning strategies</label>
+                    </div>
+                    <div class="flex items-start gap-3 py-1.5">
+                        <input type="checkbox" id="svc-special" value="Special needs trust or planning" class="form-checkbox mt-1.5 w-4 h-4 accent-[#C5A46E]">
+                        <label for="svc-special" class="text-sm cursor-pointer">Special needs trust or planning</label>
+                    </div>
+                    <div class="flex items-start gap-3 py-1.5">
+                        <input type="checkbox" id="svc-charity" value="Charitable giving / Legacy planning" class="form-checkbox mt-1.5 w-4 h-4 accent-[#C5A46E]">
+                        <label for="svc-charity" class="text-sm cursor-pointer">Charitable giving / Legacy planning</label>
+                    </div>
+                    <div class="flex items-start gap-3 py-1.5 md:col-span-2">
+                        <input type="checkbox" id="svc-other" value="Not sure / Need guidance" class="form-checkbox mt-1.5 w-4 h-4 accent-[#C5A46E]">
+                        <label for="svc-other" class="text-sm cursor-pointer">Not sure yet — I would like professional guidance</label>
+                    </div>
+                </div>
+
+                <!-- Additional Details -->
+                <div class="mb-7">
+                    <label class="block text-xs uppercase tracking-wider font-semibold mb-1.5 text-slate-600">Anything else I should know? (optional)</label>
+                    <textarea id="details" rows="3" 
+                              class="w-full border border-slate-300 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:border-[#C5A46E] placeholder:text-slate-400"
+                              placeholder="We recently had our first child. Looking to update our documents and set up a trust..."></textarea>
+                </div>
+
+                <button type="submit"
+                        class="w-full h-14 bg-[#0F2942] hover:bg-[#162d48] active:bg-black transition-colors text-white text-[15px] font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+                    <span>SUBMIT MY INTERESTS</span>
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+                
+                <p class="text-center text-xs text-slate-500 mt-4">Your information is confidential. I will contact you within 1 business day.</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS / SOCIAL PROOF -->
+    <section class="bg-[#0F2942] py-12 text-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-8">
+                <div class="uppercase tracking-[2.5px] text-xs text-[#C5A46E]">REAL CLIENTS. REAL RESULTS.</div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6 text-sm">
+                <div class="bg-white/5 border border-white/10 rounded-3xl p-7">
+                    <div class="flex gap-x-1 text-[#C5A46E] mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="leading-relaxed">"Michael helped us set up a living trust and properly fund it. The entire process was clear and stress-free. We now have complete peace of mind."</p>
+                    <div class="mt-4 text-xs text-white/60">— The Ramirez Family, San Jose</div>
+                </div>
+                
+                <div class="bg-white/5 border border-white/10 rounded-3xl p-7">
+                    <div class="flex gap-x-1 text-[#C5A46E] mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="leading-relaxed">"He completely restructured our retirement beneficiaries and saved us from major tax problems. Highly professional and incredibly knowledgeable."</p>
+                    <div class="mt-4 text-xs text-white/60">— David &amp; Susan K., Los Gatos</div>
+                </div>
+                
+                <div class="bg-white/5 border border-white/10 rounded-3xl p-7">
+                    <div class="flex gap-x-1 text-[#C5A46E] mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="leading-relaxed">"We needed to update our plan after our daughter was born. Michael made it simple and fast. We feel prepared and protected."</p>
+                    <div class="mt-4 text-xs text-white/60">— Michael &amp; Priya T., Fremont</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <div class="max-w-3xl mx-auto px-6 py-12 text-center">
+        <p class="text-xl text-[#0F2942] font-semibold">Ready to protect your family’s future?</p>
+        <p class="text-slate-600 mt-2 mb-6">Take the short questionnaire above or call me directly to schedule a no-pressure consultation.</p>
+        
+        <div class="flex items-center justify-center gap-x-4">
+            <a href="#questionnaire" 
+               class="px-8 py-3 font-semibold bg-[#C5A46E] text-[#0F2942] rounded-2xl hover:bg-[#b38d51]">Open Questionnaire</a>
+            <a href="tel:4085550123" class="px-6 py-3 font-medium border border-slate-300 hover:bg-slate-100 rounded-2xl text-sm flex items-center gap-2">
+                <i class="fa-solid fa-phone"></i> 
+                <span>(408) 555-0123</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="border-t bg-white">
+        <div class="max-w-6xl mx-auto px-6 py-9 text-xs text-slate-500 flex flex-col md:flex-row md:justify-between gap-y-3 items-center">
+            <div>© 2026 Michael S. Parkin, CEP®, AIF®. All rights reserved.</div>
+            <div class="flex gap-x-5">
+                <a href="#" class="hover:text-slate-700">Privacy</a>
+                <a href="#" class="hover:text-slate-700">Disclaimer</a>
+                <a href="tel:4085550123" class="hover:text-slate-700">(408) 555-0123</a>
+            </div>
+            <div class="text-[10px]">This website is for informational purposes only and does not constitute legal advice.</div>
+        </div>
+    </footer>
+
+    <!-- SUCCESS MODAL -->
+    <div id="success-modal" onclick="closeModal(event)" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm flex items-center justify-center z-[100]">
+        <div onclick="event.stopImmediatePropagation()" 
+             class="success-modal bg-white w-full max-w-md mx-4 rounded-3xl overflow-hidden shadow-2xl">
+            
+            <div class="px-8 pt-8 pb-6 text-center">
+                <div class="mx-auto w-14 h-14 rounded-full bg-emerald-100 flex items-center justify-center mb-5">
+                    <i class="fa-solid fa-check text-3xl text-emerald-600"></i>
+                </div>
+                
+                <h3 class="text-2xl font-semibold tracking-tight text-[#0F2942]">Thank you!</h3>
+                <p class="mt-3 text-slate-600">I've received your interests and will reach out within one business day.</p>
+                
+                <div id="summary-box" 
+                     class="mt-6 bg-slate-50 border text-left text-sm rounded-2xl p-4 text-slate-700">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+            
+            <div class="border-t px-8 py-5 flex flex-col gap-y-2.5 bg-slate-50">
+                <button onclick="emailSelections()" 
+                        class="w-full py-3 rounded-2xl bg-white border border-slate-300 text-sm font-semibold flex items-center justify-center gap-2 hover:bg-slate-100 transition">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Email My Selections to Michael</span>
+                </button>
+                
+                <button onclick="closeModal()" 
+                        class="text-sm text-slate-500 hover:text-slate-800 py-2 font-medium">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Tailwind script
+        function initializeTailwind() {
+            document.documentElement.style.setProperty('--accent', '#C5A46E');
+        }
+
+        // Form handling
+        let formData = {};
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('fullName').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const details = document.getElementById('details').value.trim();
+            
+            // Collect checked services
+            const services = [];
+            const checkboxes = document.querySelectorAll('#interest-form input[type="checkbox"]:checked');
+            checkboxes.forEach(cb => services.push(cb.value));
+            
+            if (services.length === 0) {
+                alert("Please select at least one service you're interested in.");
+                return;
+            }
+
+            formData = {
+                name,
+                email,
+                phone,
+                services,
+                details,
+                timestamp: new Date().toLocaleString()
+            };
+
+            // Show success modal with summary
+            showSuccessModal();
+            
+            // Optional: clear form after submission
+            // document.getElementById('interest-form').reset();
+        }
+
+        function showSuccessModal() {
+            const modal = document.getElementById('success-modal');
+            const summaryBox = document.getElementById('summary-box');
+            
+            let html = `
+                <div class="font-medium mb-1 text-xs tracking-widest text-slate-500">YOUR SELECTIONS</div>
+                <div class="font-semibold text-[#0F2942]">${formData.name}</div>
+                <div class="text-xs mb-3 text-slate-500">${formData.email} • ${formData.phone}</div>
+            `;
+            
+            html += '<div class="mb-1 text-xs font-semibold uppercase tracking-wider text-slate-600">Interested Services:</div>';
+            html += '<ul class="space-y-[2px] text-sm">';
+            formData.services.forEach(s => {
+                html += `<li class="flex items-start"><span class="text-emerald-600 mr-1.5 mt-[1px]">•</span>${s}</li>`;
+            });
+            html += '</ul>';
+            
+            if (formData.details) {
+                html += `<div class="mt-3 text-xs"><span class="font-semibold">Notes:</span> ${formData.details}</div>`;
+            }
+            
+            summaryBox.innerHTML = html;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal(e) {
+            if (!e || e.target.id === 'success-modal') {
+                const modal = document.getElementById('success-modal');
+                modal.classList.remove('flex');
+                modal.classList.add('hidden');
+                
+                // Reset the form after closing
+                document.getElementById('interest-form').reset();
+            }
+        }
+
+        function emailSelections() {
+            const { name, email, phone, services, details } = formData;
+            
+            const subject = encodeURIComponent(`Estate Planning Interest from ${name}`);
+            
+            let body = `Hello Michael,\n\n`;
+            body += `I'm interested in learning more about your estate planning services.\n\n`;
+            body += `Name: ${name}\n`;
+            body += `Email: ${email}\n`;
+            body += `Phone: ${phone}\n\n`;
+            body += `Services of interest:\n`;
+            services.forEach((s, i) => body += `• ${s}\n`);
+            
+            if (details) {
+                body += `\nAdditional notes:\n${details}\n`;
+            }
+            
+            body += `\nThank you,\n${name}`;
+            
+            const mailto = `mailto:michael@secureinvestmentmanagement.com?subject=${subject}&body=${encodeURIComponent(body)}`;
+            
+            window.location.href = mailto;
+        }
+
+        // Keyboard support for modal
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                const modal = document.getElementById('success-modal');
+                if (!modal.classList.contains('hidden')) {
+                    modal.classList.remove('flex');
+                    modal.classList.add('hidden');
+                }
+            }
+        });
+
+        // Small UX: allow clicking labels anywhere to check
+        function enhanceCheckboxes() {
+            const labels = document.querySelectorAll('#interest-form label');
+            labels.forEach(label => {
+                label.addEventListener('click', () => {
+                    const inputId = label.getAttribute('for');
+                    if (inputId) {
+                        const input = document.getElementById(inputId);
+                        if (input) {
+                            // The native label click will toggle it automatically
+                        }
+                    }
+                });
+            });
+        }
+
+        // Initialize everything
+        function init() {
+            initializeTailwind();
+            enhanceCheckboxes();
+            
+            // Make sure images load nicely
+            console.log('%c[Estate Planner Landing] Page initialized successfully.', 'color:#64748b');
+            
+            // Optional: pre-select nothing
+        }
+
+        window.onload = init;
+    </script>
+</body>
+</html>
