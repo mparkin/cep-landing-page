@@ -6,7 +6,7 @@
     <title>Michael S. Parkin, CEP® • Accredited Investment Fiduciary®</title>
     <!-- 
       CUSTOMIZATION NOTES:
-      - Replace (408) 555-0123 with your actual phone number (multiple places)
+      - Phone number: (831) 297-2573 (update the tel: links, spans, and placeholder if needed)
       - Replace michael@secureinvestmentmanagement.com if needed
       - Logo and headshot use relative files: cep-logo.jpg + MPHeadshot.jpg
       - File should live next to those images in Downloads for images to load
@@ -119,10 +119,10 @@
                 </div>
 
                 <div class="hidden md:flex items-center gap-x-4">
-                    <a href="tel:4085550123" 
+                    <a href="tel:8312972573" 
                        class="flex items-center gap-x-2 px-5 py-2.5 text-sm font-semibold text-[#0F2942] hover:bg-slate-100 rounded-full border border-slate-200 transition-colors">
                         <i class="fa-solid fa-phone mr-1.5"></i>
-                        <span>(408) 555-0123</span>
+                        <span>(831) 297-2573</span>
                     </a>
                     <a href="#questionnaire" 
                        class="px-6 py-2.5 rounded-full bg-[#0F2942] hover:bg-[#162d48] text-white text-sm font-semibold transition-all active:scale-[0.985]">
@@ -167,10 +167,10 @@
                             <span>Tell us what you need (1 min)</span>
                             <i class="fa-solid fa-arrow-right"></i>
                         </a>
-                        <a href="tel:4085550123" 
+                        <a href="tel:8312972573" 
                            class="inline-flex items-center justify-center gap-x-2.5 px-8 h-14 border border-white/30 hover:bg-white/10 rounded-2xl text-base font-medium transition-colors">
                             <i class="fa-solid fa-phone"></i>
-                            <span>Call (408) 555-0123</span>
+                            <span>Call (831) 297-2573</span>
                         </a>
                     </div>
 
@@ -368,7 +368,7 @@
                         <label class="block text-xs uppercase tracking-wider font-semibold mb-1.5 text-slate-600">Phone Number</label>
                         <input type="tel" id="phone" required 
                                class="w-full border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-[#C5A46E] placeholder:text-slate-400 text-sm"
-                               placeholder="(408) 555-1234">
+                               placeholder="(831) 297-2573">
                     </div>
                 </div>
 
@@ -478,9 +478,9 @@
         <div class="flex items-center justify-center gap-x-4">
             <a href="#questionnaire" 
                class="px-8 py-3 font-semibold bg-[#C5A46E] text-[#0F2942] rounded-2xl hover:bg-[#b38d51]">Open Questionnaire</a>
-            <a href="tel:4085550123" class="px-6 py-3 font-medium border border-slate-300 hover:bg-slate-100 rounded-2xl text-sm flex items-center gap-2">
+            <a href="tel:8312972573" class="px-6 py-3 font-medium border border-slate-300 hover:bg-slate-100 rounded-2xl text-sm flex items-center gap-2">
                 <i class="fa-solid fa-phone"></i> 
-                <span>(408) 555-0123</span>
+                <span>(831) 297-2573</span>
             </a>
         </div>
     </div>
@@ -492,7 +492,7 @@
             <div class="flex gap-x-5">
                 <a href="#" class="hover:text-slate-700">Privacy</a>
                 <a href="#" class="hover:text-slate-700">Disclaimer</a>
-                <a href="tel:4085550123" class="hover:text-slate-700">(408) 555-0123</a>
+                <a href="tel:8312972573" class="hover:text-slate-700">(831) 297-2573</a>
             </div>
             <div class="text-[10px]">This website is for informational purposes only and does not constitute legal advice.</div>
         </div>
@@ -509,7 +509,7 @@
                 </div>
                 
                 <h3 class="text-2xl font-semibold tracking-tight text-[#0F2942]">Thank you!</h3>
-                <p class="mt-3 text-slate-600">I've received your interests and will reach out within one business day.</p>
+                <p class="mt-3 text-slate-600">Your selections have been prepared. Click below to email them to Michael.</p>
                 
                 <div id="summary-box" 
                      class="mt-6 bg-slate-50 border text-left text-sm rounded-2xl p-4 text-slate-700">
@@ -529,6 +529,15 @@
                     Close
                 </button>
             </div>
+        </div>
+    </div>
+
+    <!-- TOAST BANNER -->
+    <div id="toast" 
+         class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-[200] max-w-md w-[92%] md:w-auto opacity-0 transition-all duration-300 ease-out">
+        <div class="bg-[#0F2942] text-white px-5 py-3.5 rounded-2xl shadow-2xl flex items-center gap-x-3 text-sm">
+            <i class="fa-solid fa-check-circle text-emerald-400"></i>
+            <span id="toast-message">Confirmation message here</span>
         </div>
     </div>
 
@@ -634,6 +643,35 @@
             const mailto = `mailto:michael@secureinvestmentmanagement.com?subject=${subject}&body=${encodeURIComponent(body)}`;
             
             window.location.href = mailto;
+
+            // Show toast banner confirmation
+            showToast("Email client opened! Please send the pre-filled message.");
+
+            // Auto-close the modal after a short delay
+            setTimeout(() => {
+                closeModal();
+            }, 2300);
+        }
+
+        function showToast(message, duration = 4200) {
+            const toast = document.getElementById('toast');
+            const msgEl = document.getElementById('toast-message');
+            
+            if (!toast || !msgEl) return;
+            
+            msgEl.textContent = message;
+            toast.classList.remove('hidden', 'opacity-0');
+            toast.classList.add('flex', 'opacity-100');
+            
+            // Auto hide the toast
+            setTimeout(() => {
+                toast.classList.remove('opacity-100');
+                toast.classList.add('opacity-0');
+                setTimeout(() => {
+                    toast.classList.remove('flex', 'opacity-0', 'opacity-100');
+                    toast.classList.add('hidden');
+                }, 300);
+            }, duration);
         }
 
         // Keyboard support for modal
