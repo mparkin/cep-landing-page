@@ -3,7 +3,7 @@
 
 A professional, responsive landing page for a Certified Estate Planner.
 
-**Live demo** (once deployed): [GitHub Pages link will go here]
+**Live demo**: https://mparkin.github.io/cep-landing-page
 
 ## Quick Start
 
@@ -35,10 +35,16 @@ A professional, responsive landing page for a Certified Estate Planner.
 
 This is a static site — deploy anywhere:
 
-- **GitHub Pages**: 
-  1. Go to repo Settings > Pages
-  2. Source: Deploy from a branch ? main
-  3. URL will be https://mparkin.github.io/cep-landing-page
+- **GitHub Pages** (recommended):
+  1. Go to your repo on GitHub → **Settings → Pages**
+  2. Under "Build and deployment":
+     - **Source**: Deploy from a branch
+     - **Branch**: `main`
+     - **Folder**: `/ (root)`
+  3. Click **Save**
+  4. Your site will be live at: https://mparkin.github.io/cep-landing-page
+
+  **Note**: It can take 1–2 minutes for the first deployment to complete.
 
 - Netlify (drag & drop the folder)
 - Vercel
